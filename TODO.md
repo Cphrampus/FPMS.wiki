@@ -1,0 +1,4 @@
+- [ ] Add Testing
+- [ ] Add Django Wireframe
+- [ ] Add schema for creating a new project
+- [ ] Add db connection
